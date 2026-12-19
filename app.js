@@ -99,7 +99,7 @@ async function openPDF(file,startPage=1,context=''){
   try{
     if(!pdfLibrary){pdfLibrary=await import('./vendor/pdf.min.mjs');pdfLibrary.GlobalWorkerOptions.workerSrc=new URL('./vendor/pdf.worker.min.mjs',import.meta.url).href;}
     if(pdfSession!==session)return;
-    session.loading=pdfLibrary.getDocument({url:new URL(file.url,document.baseURI).href,cMapUrl:new URL('./vendor/cmaps/',import.meta.url).href,cMapPacked:true,standardFontDataUrl:new URL('./vendor/standard_fonts/',import.meta.url).href,wasmUrl:new URL('./vendor/wasm/',import.meta.url).href,iccUrl:new URL('./vendor/iccs/',import.meta.url).href,disableAutoFetch:true,disableStream:false,rangeChunkSize:262144,isEvalSupported:false});
+    session.loading=pdfLibrary.getDocument({url:new URL(file.url,document.baseURI).href,cMapUrl:new URL('./vendor/cmaps/',import.meta.url).href,cMapPacked:true,standardFontDataUrl:new URL('./vendor/standard_fonts/',import.meta.url).href,wasmUrl:new URL('./vendor/wasm/',import.meta.url).href,iccUrl:new URL('./vendor/iccs/',import.meta.url).href,disableAutoFetch:true,disableStream:true,rangeChunkSize:262144,isEvalSupported:false});
     session.document=await session.loading.promise;if(pdfSession!==session){await session.document.destroy();return;}
     $('#pdf-pages').textContent=session.document.numPages;$('#pdf-page').max=session.document.numPages;
     if(startPage>session.document.numPages)session.page=1;
