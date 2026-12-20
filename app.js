@@ -35,7 +35,7 @@ function openStudent(element){if(element&&!element.open)element.open=true;}
 
 function materialItem(person,item){
   const file=person.file;
-  return `<div class="material-item"><div class="material-info"><strong>${escape(item.label)}</strong><small>${escape(item.pagesText)} · 共 ${item.pageCount} 页 · 原始PDF</small></div><div class="material-actions"><button type="button" data-pdf="${escape(file.url)}" data-page="${item.startPage}" data-context="${escape(item.label)} ${escape(item.pagesText)}">预览</button><a href="${file.url}" download="${escape(file.name)}">下载</a></div></div>`;
+  return `<div class="material-item"><div class="material-info"><strong>${escape(item.label)}</strong><small>${escape(item.pagesText)} · 共 ${item.pageCount} 页 · 原始PDF</small></div><div class="material-actions"><button type="button" data-pdf="${escape(file.previewUrl||file.url)}" data-page="${item.startPage}" data-context="${escape(item.label)} ${escape(item.pagesText)}">预览</button><a href="${file.url}" download="${escape(file.name)}">下载</a></div></div>`;
 }
 function categoryBlock(person,category){
   const content=category.available
@@ -53,7 +53,7 @@ function studentBlock(person){
     : '<span>应参训学生</span><span class="dot">·</span><span>暂无个人培训档案</span>';
   const grid=`<div class="category-grid">${person.categories.map(category=>categoryBlock(person,category)).join('')}</div>`;
   const body=archived
-    ? `${grid}${person.notes.length?`<ul class="student-notes">${person.notes.map(note=>`<li>${escape(note)}</li>`).join('')}</ul>`:''}<div class="student-file-line"><p>原始文件：${escape(person.file.path)}（整份保留，未拆分、未修改）</p><div class="file-buttons"><button type="button" class="tool-button" data-pdf="${escape(person.file.url)}" data-page="1" data-context="完整档案 PDF">阅读整份档案</button><a class="tool-button" href="${person.file.url}" download="${escape(person.file.name)}">下载完整PDF</a><a class="tool-button" href="${person.file.url}" target="_blank" rel="noopener">新窗口打开</a></div></div>`
+    ? `${grid}${person.notes.length?`<ul class="student-notes">${person.notes.map(note=>`<li>${escape(note)}</li>`).join('')}</ul>`:''}<div class="student-file-line"><p>原始文件：${escape(person.file.path)}（整份保留，未拆分、未修改）${person.file.previewUrl?`<br><span class="preview-note">在线预览使用压缩副本（${readableSize(person.file.previewBytes)}，原件 ${readableSize(person.file.bytes)}），手机打开更快；下载与新窗口为原始 PDF。</span>`:''}</p><div class="file-buttons"><button type="button" class="tool-button" data-pdf="${escape(person.file.previewUrl||person.file.url)}" data-page="1" data-context="完整档案 PDF">阅读整份档案</button><a class="tool-button" href="${person.file.url}" download="${escape(person.file.name)}">下载完整PDF</a><a class="tool-button" href="${person.file.url}" target="_blank" rel="noopener">新窗口打开</a></div></div>`
     : `${grid}<p class="student-missing-note">该学生在 Excel 应参训名单中，但未找到以姓名命名的个人 PDF 材料，以上四类材料均标记为“暂无资料”。仅表示材料尚未归档，不代表未参加培训。</p>`;
   return `<details class="student ${archived?'':'missing'}" data-name="${escape(person.name)}"><summary class="student-summary"><span class="student-avatar" aria-hidden="true">${escape(person.name.slice(0,1))}</span><div class="student-main"><div class="student-name">${escape(person.name)}</div><div class="student-meta">${meta}</div></div><div class="student-badges" aria-hidden="true">${studentBadges(person)}</div><svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="student-body">${body}</div></details>`;
 }
@@ -71,15 +71,15 @@ function renderPhotos(){
   $$('[data-photo]').forEach(button=>button.addEventListener('click',()=>openPhoto(Number(button.dataset.photo))));
 }
 function documentCard(file){
-  return `<article class="document-card"><div><span class="document-icon" aria-hidden="true">签</span><div><strong>${escape(file.name)}</strong><small>共 ${file.pages} 页 · ${readableSize(file.bytes)} · 原始扫描PDF</small></div></div><div class="doc-actions"><button type="button" data-pdf="${escape(file.url)}" data-page="1" data-context="培训签到表">在线预览</button><a href="${file.url}" download="${escape(file.name)}">下载PDF</a><a href="${file.url}" target="_blank" rel="noopener">新窗口打开</a></div></article>`;
+  return `<article class="document-card"><div><span class="document-icon" aria-hidden="true">签</span><div><strong>${escape(file.name)}</strong><small>共 ${file.pages} 页 · ${readableSize(file.bytes)} · 原始扫描PDF${file.previewUrl?` · 在线预览版 ${readableSize(file.previewBytes)}`:''}</small></div></div><div class="doc-actions"><button type="button" data-pdf="${escape(file.previewUrl||file.url)}" data-page="1" data-context="培训签到表">在线预览</button><a href="${file.url}" download="${escape(file.name)}">下载PDF</a><a href="${file.url}" target="_blank" rel="noopener">新窗口打开</a></div></article>`;
 }
 function renderDocuments(){
   $('#signup-files').innerHTML=catalog.signup.length?catalog.signup.map(documentCard).join(''):empty('当前目录未找到培训签到表');
   bindPDFButtons();
 }
-function findFile(url){
+function findFile(key){
   const files=[...catalog.students.map(s=>s.file).filter(Boolean),...catalog.signup];
-  return files.find(file=>file.url===url);
+  return files.find(file=>file.url===key||file.previewUrl===key);
 }
 function bindPDFButtons(){
   $$('[data-pdf]').forEach(button=>button.onclick=()=>{const file=findFile(button.dataset.pdf);if(file)openPDF(file,Number(button.dataset.page||1),button.dataset.context||'');else toast('未找到对应原始文件');});
@@ -89,17 +89,18 @@ $$('#main-nav a').forEach(link=>link.addEventListener('click',()=>{$('#main-nav'
 
 async function openPDF(file,startPage=1,context=''){
   await closePDFSession();
+  const source=file.previewUrl||file.url;
   const session={file,page:startPage,zoom:1,rotation:0,sequence:0,document:null,loading:null,renderTask:null};pdfSession=session;
   const dialog=$('#pdf-dialog');if(!dialog.open)dialog.showModal();
-  $('#pdf-title').textContent=file.name;$('#pdf-subtitle').textContent=`共 ${file.pages} 页 · ${readableSize(file.bytes)} · 原始PDF按需加载`;
-  $('#pdf-context').hidden=!context;$('#pdf-context').textContent=context?`当前定位：${context}（在原始完整PDF中查看）`:'';
+  $('#pdf-title').textContent=file.name;$('#pdf-subtitle').textContent=file.previewUrl?`共 ${file.pages} 页 · 在线预览版 ${readableSize(file.previewBytes)}（原件 ${readableSize(file.bytes)}）· 按需加载`:`共 ${file.pages} 页 · ${readableSize(file.bytes)} · 原始PDF按需加载`;
+  $('#pdf-context').hidden=!context;$('#pdf-context').textContent=context?`当前定位：${context}（在完整PDF中查看）`:'';
   $('#pdf-original').href=file.url;$('#pdf-download').href=file.url;$('#pdf-download').setAttribute('download',file.name);
   $('#pdf-pages').textContent=file.pages;$('#pdf-page').max=file.pages;$('#pdf-page').value=startPage;$('#pdf-zoom').textContent='100%';
   $('#pdf-canvas').hidden=true;$('#pdf-message').hidden=false;$('#pdf-message').textContent='正在加载PDF阅读器…';setPDFButtons(false);
   try{
     if(!pdfLibrary){pdfLibrary=await import('./vendor/pdf.min.mjs');pdfLibrary.GlobalWorkerOptions.workerSrc=new URL('./vendor/pdf.worker.min.mjs',import.meta.url).href;}
     if(pdfSession!==session)return;
-    session.loading=pdfLibrary.getDocument({url:new URL(file.url,document.baseURI).href,cMapUrl:new URL('./vendor/cmaps/',import.meta.url).href,cMapPacked:true,standardFontDataUrl:new URL('./vendor/standard_fonts/',import.meta.url).href,wasmUrl:new URL('./vendor/wasm/',import.meta.url).href,iccUrl:new URL('./vendor/iccs/',import.meta.url).href,disableAutoFetch:true,disableStream:true,rangeChunkSize:262144,isEvalSupported:false});
+    session.loading=pdfLibrary.getDocument({url:new URL(source,document.baseURI).href,cMapUrl:new URL('./vendor/cmaps/',import.meta.url).href,cMapPacked:true,standardFontDataUrl:new URL('./vendor/standard_fonts/',import.meta.url).href,wasmUrl:new URL('./vendor/wasm/',import.meta.url).href,iccUrl:new URL('./vendor/iccs/',import.meta.url).href,disableAutoFetch:true,disableStream:true,rangeChunkSize:262144,isEvalSupported:false});
     session.document=await session.loading.promise;if(pdfSession!==session){await session.document.destroy();return;}
     $('#pdf-pages').textContent=session.document.numPages;$('#pdf-page').max=session.document.numPages;
     if(startPage>session.document.numPages)session.page=1;

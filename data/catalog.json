@@ -1,7 +1,7 @@
 {
   "title": "2026年度研究生实验技能培训总结",
   "subtitle": "实验室内部查阅 · 2026年度资料归档",
-  "builtAt": "2026-12-19T17:39:53",
+  "builtAt": "2026-12-20T09:33:16",
   "workbook": {
     "path": "培训内容.xlsx",
     "url": "materials/%E5%9F%B9%E8%AE%AD%E5%86%85%E5%AE%B9.xlsx",
@@ -90,7 +90,17 @@
     {
       "name": "陈淑银",
       "source": "Sheet1!F2",
-      "file": null
+      "file": {
+        "path": "学生整理试卷/陈淑银.pdf",
+        "url": "materials/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E9%99%88%E6%B7%91%E9%93%B6.pdf",
+        "name": "陈淑银.pdf",
+        "bytes": 6805182,
+        "sha256": "079122f8a86d5cf55f0329e1ba9cc181f5569fe6c95b1fb04634758a79fb47a4",
+        "extension": ".pdf",
+        "pages": 4,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E9%99%88%E6%B7%91%E9%93%B6.pdf",
+        "previewBytes": 552666
+      }
     },
     {
       "name": "黄泳淇",
@@ -102,7 +112,9 @@
         "bytes": 7142778,
         "sha256": "98f5ecfc43015d13619e77e0c935e0f93f53359b29351668cb99c0d14b158d18",
         "extension": ".pdf",
-        "pages": 27
+        "pages": 27,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E9%BB%84%E6%B3%B3%E6%B7%87.pdf",
+        "previewBytes": 5993987
       }
     },
     {
@@ -115,7 +127,9 @@
         "bytes": 11153816,
         "sha256": "e91a7e587183a41746f975de9a4a9be84f08ab085581f17fed24e8ac714363dc",
         "extension": ".pdf",
-        "pages": 21
+        "pages": 21,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E6%9D%8E%E6%96%87%E9%9D%99.pdf",
+        "previewBytes": 4844169
       }
     },
     {
@@ -133,7 +147,9 @@
         "bytes": 18451069,
         "sha256": "b6513977048ebc7c8f3a97d1238ed3156c528fda2113c8b868083e46634077dc",
         "extension": ".pdf",
-        "pages": 19
+        "pages": 19,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E5%BC%A0%E5%98%89%E7%90%AA.pdf",
+        "previewBytes": 4215254
       }
     },
     {
@@ -146,7 +162,9 @@
         "bytes": 15416935,
         "sha256": "7824d956cff249124c0f4c2dca4feb0bd67d55a4cd7ed14fe8f7302a04c120a8",
         "extension": ".pdf",
-        "pages": 17
+        "pages": 17,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E4%B8%A5%E5%BF%97%E8%88%AA.pdf",
+        "previewBytes": 3733612
       }
     },
     {
@@ -159,7 +177,9 @@
         "bytes": 23242994,
         "sha256": "15a760b1c2778fed3cf35f51e19e8e895e1beaacf2eb15a1cf83426ade4a2dd0",
         "extension": ".pdf",
-        "pages": 32
+        "pages": 32,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E8%8B%8F%E8%8A%8A%E6%B2%84.pdf",
+        "previewBytes": 6051110
       }
     },
     {
@@ -172,7 +192,9 @@
         "bytes": 42698085,
         "sha256": "b7383892d34daecaf6864f1cf627da377aa8482ea6f1fe3a84108e36ffb84cb9",
         "extension": ".pdf",
-        "pages": 16
+        "pages": 16,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E8%8B%8F%E7%82%AB%E6%98%8A.pdf",
+        "previewBytes": 2533856
       }
     },
     {
@@ -190,7 +212,9 @@
         "bytes": 33020866,
         "sha256": "897f0bc60bc3fe14e1744671af6fd4f77ba1028ae06ea3fb2450efa35034c7e8",
         "extension": ".pdf",
-        "pages": 26
+        "pages": 26,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E5%AD%99%E6%B9%98%20.pdf",
+        "previewBytes": 5801390
       }
     },
     {
@@ -203,7 +227,9 @@
         "bytes": 20399875,
         "sha256": "e06725f14fef52e7348f9d31c9990dce2b122bebd5159e815c0259ad898fc8af",
         "extension": ".pdf",
-        "pages": 15
+        "pages": 15,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E8%91%A3%E6%A2%93%E6%81%92.pdf",
+        "previewBytes": 2893694
       }
     },
     {
@@ -234,7 +260,9 @@
         "bytes": 8424336,
         "sha256": "0af7a8805654a7f831dd8b6ce59fcaeb838a41bc3fc24076441dcd2af11cfbb0",
         "extension": ".pdf",
-        "pages": 15
+        "pages": 15,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E6%9D%A8%E5%BB%BA%E5%81%A5.pdf",
+        "previewBytes": 3100004
       }
     },
     {
@@ -247,7 +275,9 @@
         "bytes": 115323321,
         "sha256": "537196252cc01ccba6d39569a802bcf7a232be64d28b976dfb5b7ea4221c6a2f",
         "extension": ".pdf",
-        "pages": 23
+        "pages": 23,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E5%BD%AD%E6%95%8F%E6%80%A1.pdf",
+        "previewBytes": 4775011
       }
     },
     {
@@ -260,7 +290,9 @@
         "bytes": 10401371,
         "sha256": "346825cd81c2994eefa7ba425cefb1579ad74620acd94e15909f14f228ac7fa1",
         "extension": ".pdf",
-        "pages": 19
+        "pages": 19,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E6%9E%97%E6%98%95.pdf",
+        "previewBytes": 3760657
       }
     },
     {
@@ -273,7 +305,9 @@
         "bytes": 22178932,
         "sha256": "cc3a5ca916825b89edba7aec3ec5a775fe0a094328bc00141f8ee160048ff1ab",
         "extension": ".pdf",
-        "pages": 15
+        "pages": 15,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E7%BD%97%E5%8D%93%E9%B9%8F%20.pdf",
+        "previewBytes": 2046162
       }
     },
     {
@@ -286,7 +320,9 @@
         "bytes": 7713222,
         "sha256": "ac6c7bd2ba4c65ee8f967ab2285891f5e8edd6cc6f21bffc507a18b143fd358a",
         "extension": ".pdf",
-        "pages": 22
+        "pages": 22,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E6%96%87%E5%AE%B6%E8%B0%A6.pdf",
+        "previewBytes": 3161348
       }
     }
   ],
@@ -294,22 +330,50 @@
     {
       "name": "陈淑银",
       "source": "Sheet1!F2",
-      "status": "missing",
-      "file": null,
+      "status": "archived",
+      "file": {
+        "path": "学生整理试卷/陈淑银.pdf",
+        "url": "materials/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E9%99%88%E6%B7%91%E9%93%B6.pdf",
+        "name": "陈淑银.pdf",
+        "bytes": 6805182,
+        "sha256": "079122f8a86d5cf55f0329e1ba9cc181f5569fe6c95b1fb04634758a79fb47a4",
+        "extension": ".pdf",
+        "pages": 4,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E9%99%88%E6%B7%91%E9%93%B6.pdf",
+        "previewBytes": 552666
+      },
       "categories": [
         {
           "key": "written",
           "label": "笔试试卷",
-          "available": false,
-          "items": [],
-          "missingText": "暂无资料"
+          "available": true,
+          "items": [
+            {
+              "type": "written",
+              "label": "笔试试卷",
+              "startPage": 1,
+              "endPage": 1,
+              "pagesText": "第1页",
+              "pageCount": 1
+            }
+          ],
+          "missingText": ""
         },
         {
           "key": "practice",
           "label": "实操考核表",
-          "available": false,
-          "items": [],
-          "missingText": "暂无资料"
+          "available": true,
+          "items": [
+            {
+              "type": "equipment",
+              "label": "仪器考核表",
+              "startPage": 2,
+              "endPage": 3,
+              "pagesText": "第2–3页",
+              "pageCount": 2
+            }
+          ],
+          "missingText": ""
         },
         {
           "key": "records",
@@ -321,13 +385,25 @@
         {
           "key": "other",
           "label": "其他考核材料",
-          "available": false,
-          "items": [],
-          "missingText": "暂无资料"
+          "available": true,
+          "items": [
+            {
+              "type": "interview",
+              "label": "面试评分表",
+              "startPage": 4,
+              "endPage": 4,
+              "pagesText": "第4页",
+              "pageCount": 1
+            }
+          ],
+          "missingText": ""
         }
       ],
-      "availableCount": 0,
-      "notes": [],
+      "availableCount": 3,
+      "notes": [
+        "原始PDF中未见实验记录材料，实验记录标记为“暂无资料”。",
+        "当前PDF中笔试试卷仅见首页（卷面标注共6页），后续试卷页待补核。"
+      ],
       "blankPages": [],
       "unclassifiedPages": []
     },
@@ -342,7 +418,9 @@
         "bytes": 7142778,
         "sha256": "98f5ecfc43015d13619e77e0c935e0f93f53359b29351668cb99c0d14b158d18",
         "extension": ".pdf",
-        "pages": 27
+        "pages": 27,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E9%BB%84%E6%B3%B3%E6%B7%87.pdf",
+        "previewBytes": 5993987
       },
       "categories": [
         {
@@ -434,7 +512,9 @@
         "bytes": 11153816,
         "sha256": "e91a7e587183a41746f975de9a4a9be84f08ab085581f17fed24e8ac714363dc",
         "extension": ".pdf",
-        "pages": 21
+        "pages": 21,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E6%9D%8E%E6%96%87%E9%9D%99.pdf",
+        "previewBytes": 4844169
       },
       "categories": [
         {
@@ -568,7 +648,9 @@
         "bytes": 18451069,
         "sha256": "b6513977048ebc7c8f3a97d1238ed3156c528fda2113c8b868083e46634077dc",
         "extension": ".pdf",
-        "pages": 19
+        "pages": 19,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E5%BC%A0%E5%98%89%E7%90%AA.pdf",
+        "previewBytes": 4215254
       },
       "categories": [
         {
@@ -662,7 +744,9 @@
         "bytes": 15416935,
         "sha256": "7824d956cff249124c0f4c2dca4feb0bd67d55a4cd7ed14fe8f7302a04c120a8",
         "extension": ".pdf",
-        "pages": 17
+        "pages": 17,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E4%B8%A5%E5%BF%97%E8%88%AA.pdf",
+        "previewBytes": 3733612
       },
       "categories": [
         {
@@ -754,7 +838,9 @@
         "bytes": 23242994,
         "sha256": "15a760b1c2778fed3cf35f51e19e8e895e1beaacf2eb15a1cf83426ade4a2dd0",
         "extension": ".pdf",
-        "pages": 32
+        "pages": 32,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E8%8B%8F%E8%8A%8A%E6%B2%84.pdf",
+        "previewBytes": 6051110
       },
       "categories": [
         {
@@ -846,7 +932,9 @@
         "bytes": 42698085,
         "sha256": "b7383892d34daecaf6864f1cf627da377aa8482ea6f1fe3a84108e36ffb84cb9",
         "extension": ".pdf",
-        "pages": 16
+        "pages": 16,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E8%8B%8F%E7%82%AB%E6%98%8A.pdf",
+        "previewBytes": 2533856
       },
       "categories": [
         {
@@ -980,7 +1068,9 @@
         "bytes": 33020866,
         "sha256": "897f0bc60bc3fe14e1744671af6fd4f77ba1028ae06ea3fb2450efa35034c7e8",
         "extension": ".pdf",
-        "pages": 26
+        "pages": 26,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E5%AD%99%E6%B9%98%20.pdf",
+        "previewBytes": 5801390
       },
       "categories": [
         {
@@ -1072,7 +1162,9 @@
         "bytes": 20399875,
         "sha256": "e06725f14fef52e7348f9d31c9990dce2b122bebd5159e815c0259ad898fc8af",
         "extension": ".pdf",
-        "pages": 15
+        "pages": 15,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E8%91%A3%E6%A2%93%E6%81%92.pdf",
+        "previewBytes": 2893694
       },
       "categories": [
         {
@@ -1291,7 +1383,9 @@
         "bytes": 8424336,
         "sha256": "0af7a8805654a7f831dd8b6ce59fcaeb838a41bc3fc24076441dcd2af11cfbb0",
         "extension": ".pdf",
-        "pages": 15
+        "pages": 15,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E6%9D%A8%E5%BB%BA%E5%81%A5.pdf",
+        "previewBytes": 3100004
       },
       "categories": [
         {
@@ -1383,7 +1477,9 @@
         "bytes": 115323321,
         "sha256": "537196252cc01ccba6d39569a802bcf7a232be64d28b976dfb5b7ea4221c6a2f",
         "extension": ".pdf",
-        "pages": 23
+        "pages": 23,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E5%BD%AD%E6%95%8F%E6%80%A1.pdf",
+        "previewBytes": 4775011
       },
       "categories": [
         {
@@ -1479,7 +1575,9 @@
         "bytes": 10401371,
         "sha256": "346825cd81c2994eefa7ba425cefb1579ad74620acd94e15909f14f228ac7fa1",
         "extension": ".pdf",
-        "pages": 19
+        "pages": 19,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E6%9E%97%E6%98%95.pdf",
+        "previewBytes": 3760657
       },
       "categories": [
         {
@@ -1571,7 +1669,9 @@
         "bytes": 22178932,
         "sha256": "cc3a5ca916825b89edba7aec3ec5a775fe0a094328bc00141f8ee160048ff1ab",
         "extension": ".pdf",
-        "pages": 15
+        "pages": 15,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E7%BD%97%E5%8D%93%E9%B9%8F%20.pdf",
+        "previewBytes": 2046162
       },
       "categories": [
         {
@@ -1663,7 +1763,9 @@
         "bytes": 7713222,
         "sha256": "ac6c7bd2ba4c65ee8f967ab2285891f5e8edd6cc6f21bffc507a18b143fd358a",
         "extension": ".pdf",
-        "pages": 22
+        "pages": 22,
+        "previewUrl": "assets/preview/%E5%AD%A6%E7%94%9F%E6%95%B4%E7%90%86%E8%AF%95%E5%8D%B7/%E6%96%87%E5%AE%B6%E8%B0%A6.pdf",
+        "previewBytes": 3161348
       },
       "categories": [
         {
@@ -1746,14 +1848,13 @@
     }
   ],
   "peopleCount": 18,
-  "archivedCount": 14,
+  "archivedCount": 15,
   "missing": [
-    "陈淑银",
     "张铠川",
     "莘枫",
     "许国斌"
   ],
-  "availableCount": 55,
+  "availableCount": 58,
   "projectCount": 12,
   "period": "2026-10-13 至 2026-12-15",
   "signup": [
@@ -1764,7 +1865,9 @@
       "bytes": 6617484,
       "sha256": "97cb13a650ded542a262abcdfe9ff1a0407e140f2b7527c1938806b99496b027",
       "extension": ".pdf",
-      "pages": 12
+      "pages": 12,
+      "previewUrl": "assets/preview/%E7%A0%94%E7%A9%B6%E7%94%9F%E5%AE%9E%E9%AA%8C%E6%8A%80%E8%83%BD%E5%9F%B9%E8%AE%AD%E7%AD%BE%E5%88%B0%E8%A1%A8.pdf",
+      "previewBytes": 1671794
     }
   ],
   "photos": [

@@ -218,3 +218,4 @@ select{border:1px solid #d5dfd1;background:#fff;appearance:none;color:#5a7557;pa
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{.site-header,.hero-actions,.search-box,.gallery-tools,.archive-tools,dialog,.site-footer{display:none!important}.wrap{width:100%}.hero{min-height:0;padding:0 0 30px;grid-template-columns:1fr 1fr}.section{padding:28px 0;break-inside:auto}.section-tint{background:white}.student,.document-card,tr{break-inside:avoid}.source-note{font-size:10px}}
 .student-missing-note{margin-top:12px;font-size:12px;color:#8c8a76;background:#f6f4ed;border-left:2px solid #d8d1b8;padding:10px 14px;line-height:1.9}
+.preview-note{color:#8a978b;font-size:11px}
