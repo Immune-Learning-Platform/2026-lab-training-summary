@@ -2,7 +2,7 @@
 
 面向实验室成员公开查阅的静态网页，包含四个板块：培训内容、学生培训档案、培训照片、培训签到表。
 
-访问地址：https://immune-learning-platform.github.io/2026-lab-training-summary/
+访问地址：https://vet-lab-training.github.io/lab-training-2026/
 
 - 页面为纯 HTML/CSS/JavaScript，PDF 阅读器（PDF.js）随项目存放，不依赖外部 CDN。
 - `materials/` 为原始资料的逐字节副本；PDF 使用 Git LFS 存储，由 GitHub Actions 在构建时检出并打包为 Pages 站点。
